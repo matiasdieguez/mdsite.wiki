@@ -1,5 +1,3 @@
-# Data Transfer Object
-
 This pattern is used to pass information decoupling the data objects from the Domain Model Entities
 
 - Use this pattern to avoid exposing Model Entities wich contains sensitive or non relevant data
